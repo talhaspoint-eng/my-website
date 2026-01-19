@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aurora Textiles — Unstitched Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Aurora Textiles</div>
+    <div class="actions">
+      <input id="searchInput" type="search" placeholder="Search fabric or brand…" />
+      <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="lawn">Lawn</option>
+        <option value="chiffon">Chiffon</option>
+        <option value="khaddar">Khaddar</option>
+        <option value="suit-2pc">2-Piece Suit</option>
+        <option value="suit-3pc">3-Piece Suit</option>
+      </select>
+      <button id="cartButton" aria-controls="cartDrawer" aria-expanded="false">Cart (0)</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Unstitched collections</h1>
+      <p>Choose fabric by meter or complete suit sets. New arrivals every week.</p>
+    </section>
+
+    <section>
+      <h2>Featured fabrics</h2>
+      <div id="productGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <!-- Cart Drawer -->
+  <aside id="cartDrawer" class="cart" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your cart</h3>
+      <button id="closeCart" class="icon-btn" aria-label="Close cart">?</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="summary-row"><span>Subtotal</span><span id="subtotal">PKR 0</span></div>
+      <div class="summary-row small"><span>Shipping</span><span id="shipping">PKR 0</span></div>
+      <div class="summary-row total"><strong>Total</strong><strong id="total">PKR 0</strong></div>
+      <button id="checkoutBtn" class="primary">Checkout</button>
+      <button id="clearCartBtn" class="secondary">Clear cart</button>
+    </div>
+  </aside>
+
+  <div id="overlay" class="overlay" hidden></div>
+
+  <footer class="footer">
+    <p>© 2025 Aurora Textiles. All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
